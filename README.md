@@ -1,12 +1,5 @@
 # RonaldoSeven7
 
-****  
-**Ningxia University · B.Eng. in Software Engineering (Intelligent Engineering & Technology), Class of 2023 (Expected 2027)**
-
-- **求
-- **GitHub**：https://github.com/RonaldoSeven7
-
----
 
 ## 精选项目 / Featured Projects（置顶推荐顺序）
 
