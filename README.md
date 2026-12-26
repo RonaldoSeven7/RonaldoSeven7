@@ -1,9 +1,9 @@
 # RonaldoSeven7
 
-**宁夏大学 · 软件工程（智能工程与技术）2023 级本科生（预计 2027 年毕业）**  
+****  
 **Ningxia University · B.Eng. in Software Engineering (Intelligent Engineering & Technology), Class of 2023 (Expected 2027)**
 
-- **求职方向 / Target Roles**：AI 工程（AI Engineering） · 计算机视觉算法（Computer Vision） · 软件研发（Software R&D）
+- **求
 - **GitHub**：https://github.com/RonaldoSeven7
 
 ---
